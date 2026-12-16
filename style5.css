@@ -1,0 +1,162 @@
+.div{
+    font-size: 25px;
+    background-color: blue;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    font-family: Arial, Helvetica, sans-serif;
+    border: 5px solid black;
+    color: black;
+}
+body{
+    background-color: gray;
+}
+.ab{
+    top:-10px;
+    left: 600px;
+}
+.tel{
+    width: 300px;
+    height: 300px;
+    font-size: 18px;
+
+}
+a{
+    color: white;
+}
+h1{
+    text-align: center;
+}
+.ima{
+    width: 350px;
+    height: 200px;
+}
+.btn{
+    background-color: orangered;
+    color: white;
+    text-align: center;
+    border: 2px;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+}
+img{
+    width: 35px;
+    height: 35px;
+}
+.ratings{
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    grid: 24px;
+    border: 5px solid gray;
+    border-radius: 15px;
+    background-color: white;
+    width: 500px;
+    height: 60px;
+}
+.wa{
+    color: white;
+}
+.wb{
+    width: 450px;
+    height: 250px;
+}
+.wq{
+    height: 150px;
+    width: 50px;
+    position: absolute;
+    /* bottom: 1095px; */
+    /* left: 410px; */
+
+}
+.badge{
+    border: 2px solid;
+    border-radius: 20px;
+    /* padding: 0px 20px; */
+    position: relative;
+    /* bottom: -40px; */
+    background-color: green;
+    width: 100px;
+    height: 30px;
+}
+.card{
+    border: 2px solid black;
+    width: 450px;
+    height: 655px;
+    
+}
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+label, input, select{
+    font-size: 20px;
+    background-color: orangered;
+    border: 2px solid black;
+}
+.bul{
+    border: 5px solid lightseagreen;
+    background-color: lightblue;
+    color: black;
+}
+.td, .th {
+    display: block;
+    width: 100%;
+}
+label{
+    display: grid;
+    grid-template-columns: repeat(3 ,1fr);
+}
+.la{
+    position: absolute;
+    left: -300px;
+}
+@media (max-width: 768px) {
+      .badge{
+        font-size: 5px;
+        width: 5px;
+        height: 5px;
+      }
+      .wq{
+        height: 75px;
+        width: 25px;
+      }
+      .wb{
+        width: 225px;
+        height: 125px;
+      }
+      .btn{
+        font-size: 1px;
+        width: 75px;
+        height: 15px;
+      }
+      .ratings{
+        display: flex;
+        grid-template-columns: repeat(3, 1fr);
+        grid: 24px;
+        border: 2px solid gray;
+        width: 175px;
+        height: 20px;
+     }
+    }
+    /* tr{ */
+        /* display: grid; */
+        /* grid-template-columns: repeat(1, 1fr); */
+        /* gap: 20px; */
+    /* } */
+    /* td{ */
+        /* display: grid; */
+        /* grid-template-columns: repeat(2, 1fr); */
+        /* gap: 20px; */
+    /* } */
+/* .td, .tha { */
+    /* display: table-cell; */
+    /* vertical-align: top; */
+    /* text-align: left;    */
+    /* padding: 15px;       */
+/* } */
+td, th{
+    text-align: center;
+}
+label{
+    width: 300px;
+}
